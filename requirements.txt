@@ -1,0 +1,5 @@
+pandas
+scikit-learn
+pyswip
+python-constraint
+matplotlib
