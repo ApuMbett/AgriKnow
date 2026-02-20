@@ -1,0 +1,4 @@
+Dimensione Problema (N),Algoritmo Base (Time ms),Algoritmo Base (Nodes),Algoritmo Ottimizzato (Time ms),Algoritmo Ottimizzato (Nodes),Speedup Factor
+10,0.04,37,0.10,10,0.39x
+50,28.84,45932,1.98,50,14.59x
+100,1.81,3367,12.19,100,0.15x

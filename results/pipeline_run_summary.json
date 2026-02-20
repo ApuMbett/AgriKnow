@@ -1,0 +1,231 @@
+{
+  "top_k": 3,
+  "seed": 42,
+  "sampled_validation_indices": [
+    198,
+    176,
+    175,
+    248,
+    42,
+    151,
+    877,
+    274,
+    891
+  ],
+  "evaluation": {
+    "accuracy": 1.0,
+    "f1_macro": 1.0,
+    "brier_score": 0.012355
+  },
+  "domains": {
+    "p_0_0": [
+      "maize",
+      "rice",
+      "lentil"
+    ],
+    "p_0_1": [
+      "maize",
+      "rice",
+      "lentil"
+    ],
+    "p_0_2": [
+      "maize",
+      "rice",
+      "lentil"
+    ],
+    "p_1_0": [
+      "chickpea",
+      "maize",
+      "rice"
+    ],
+    "p_1_1": [
+      "rice",
+      "maize",
+      "lentil"
+    ],
+    "p_1_2": [
+      "maize",
+      "chickpea",
+      "rice"
+    ],
+    "p_2_0": [
+      "lentil",
+      "rice",
+      "maize"
+    ],
+    "p_2_1": [
+      "chickpea",
+      "rice",
+      "maize"
+    ],
+    "p_2_2": [
+      "lentil",
+      "rice",
+      "maize"
+    ]
+  },
+  "solution": {
+    "p_1_1": "lentil",
+    "p_1_0": "rice",
+    "p_1_2": "rice",
+    "p_2_1": "maize",
+    "p_0_1": "lentil",
+    "p_2_0": "lentil",
+    "p_2_2": "lentil",
+    "p_0_0": "lentil",
+    "p_0_2": "lentil"
+  },
+  "kb_crops": [
+    "chickpea",
+    "lentil",
+    "maize",
+    "rice",
+    "tea"
+  ],
+  "explanations": [
+    {
+      "parcel": "p_1_1",
+      "discarded_crop": "rice",
+      "neighbor_parcel": "p_2_1",
+      "neighbor_crop": "maize",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders)",
+      "message": "Coltura rice scartata in p_1_1: incompatibile con maize in parcella adiacente p_2_1 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders))."
+    },
+    {
+      "parcel": "p_1_1",
+      "discarded_crop": "maize",
+      "neighbor_parcel": "p_1_0",
+      "neighbor_crop": "rice",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders)",
+      "message": "Coltura maize scartata in p_1_1: incompatibile con rice in parcella adiacente p_1_0 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders))."
+    },
+    {
+      "parcel": "p_1_1",
+      "discarded_crop": "maize",
+      "neighbor_parcel": "p_1_2",
+      "neighbor_crop": "rice",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders)",
+      "message": "Coltura maize scartata in p_1_1: incompatibile con rice in parcella adiacente p_1_2 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders))."
+    },
+    {
+      "parcel": "p_1_0",
+      "discarded_crop": "chickpea",
+      "neighbor_parcel": "p_1_1",
+      "neighbor_crop": "lentil",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia)",
+      "message": "Coltura chickpea scartata in p_1_0: incompatibile con lentil in parcella adiacente p_1_1 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia))."
+    },
+    {
+      "parcel": "p_1_0",
+      "discarded_crop": "chickpea",
+      "neighbor_parcel": "p_2_0",
+      "neighbor_crop": "lentil",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia)",
+      "message": "Coltura chickpea scartata in p_1_0: incompatibile con lentil in parcella adiacente p_2_0 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia))."
+    },
+    {
+      "parcel": "p_1_0",
+      "discarded_crop": "chickpea",
+      "neighbor_parcel": "p_0_0",
+      "neighbor_crop": "lentil",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia)",
+      "message": "Coltura chickpea scartata in p_1_0: incompatibile con lentil in parcella adiacente p_0_0 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia))."
+    },
+    {
+      "parcel": "p_1_2",
+      "discarded_crop": "chickpea",
+      "neighbor_parcel": "p_0_2",
+      "neighbor_crop": "lentil",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia)",
+      "message": "Coltura chickpea scartata in p_1_2: incompatibile con lentil in parcella adiacente p_0_2 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia))."
+    },
+    {
+      "parcel": "p_1_2",
+      "discarded_crop": "chickpea",
+      "neighbor_parcel": "p_2_2",
+      "neighbor_crop": "lentil",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia)",
+      "message": "Coltura chickpea scartata in p_1_2: incompatibile con lentil in parcella adiacente p_2_2 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia))."
+    },
+    {
+      "parcel": "p_1_2",
+      "discarded_crop": "chickpea",
+      "neighbor_parcel": "p_1_1",
+      "neighbor_crop": "lentil",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia)",
+      "message": "Coltura chickpea scartata in p_1_2: incompatibile con lentil in parcella adiacente p_1_1 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia))."
+    },
+    {
+      "parcel": "p_2_1",
+      "discarded_crop": "chickpea",
+      "neighbor_parcel": "p_2_2",
+      "neighbor_crop": "lentil",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia)",
+      "message": "Coltura chickpea scartata in p_2_1: incompatibile con lentil in parcella adiacente p_2_2 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia))."
+    },
+    {
+      "parcel": "p_2_1",
+      "discarded_crop": "chickpea",
+      "neighbor_parcel": "p_1_1",
+      "neighbor_crop": "lentil",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia)",
+      "message": "Coltura chickpea scartata in p_2_1: incompatibile con lentil in parcella adiacente p_1_1 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia))."
+    },
+    {
+      "parcel": "p_2_1",
+      "discarded_crop": "chickpea",
+      "neighbor_parcel": "p_2_0",
+      "neighbor_crop": "lentil",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia)",
+      "message": "Coltura chickpea scartata in p_2_1: incompatibile con lentil in parcella adiacente p_2_0 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia))."
+    },
+    {
+      "parcel": "p_2_0",
+      "discarded_crop": "rice",
+      "neighbor_parcel": "p_2_1",
+      "neighbor_crop": "maize",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders)",
+      "message": "Coltura rice scartata in p_2_0: incompatibile con maize in parcella adiacente p_2_1 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders))."
+    },
+    {
+      "parcel": "p_2_0",
+      "discarded_crop": "maize",
+      "neighbor_parcel": "p_1_0",
+      "neighbor_crop": "rice",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders)",
+      "message": "Coltura maize scartata in p_2_0: incompatibile con rice in parcella adiacente p_1_0 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders))."
+    },
+    {
+      "parcel": "p_2_2",
+      "discarded_crop": "rice",
+      "neighbor_parcel": "p_2_1",
+      "neighbor_crop": "maize",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders)",
+      "message": "Coltura rice scartata in p_2_2: incompatibile con maize in parcella adiacente p_2_1 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders))."
+    },
+    {
+      "parcel": "p_2_2",
+      "discarded_crop": "maize",
+      "neighbor_parcel": "p_1_2",
+      "neighbor_crop": "rice",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders)",
+      "message": "Coltura maize scartata in p_2_2: incompatibile con rice in parcella adiacente p_1_2 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders))."
+    },
+    {
+      "parcel": "p_0_0",
+      "discarded_crop": "maize",
+      "neighbor_parcel": "p_1_0",
+      "neighbor_crop": "rice",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders)",
+      "message": "Coltura maize scartata in p_0_0: incompatibile con rice in parcella adiacente p_1_0 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders))."
+    },
+    {
+      "parcel": "p_0_2",
+      "discarded_crop": "maize",
+      "neighbor_parcel": "p_1_2",
+      "neighbor_crop": "rice",
+      "rules": "R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders)",
+      "message": "Coltura maize scartata in p_0_2: incompatibile con rice in parcella adiacente p_1_2 (R1 - Incompatibilit\u00e0 Tassonomica (stessa famiglia); R3 - Esaurimento Nutrienti (heavy feeders))."
+    }
+  ]
+}

@@ -13,7 +13,3 @@ __pycache__/
 # OS
 .DS_Store
 Thumbs.db
-
-# Project outputs
-results/
-data/processed/
