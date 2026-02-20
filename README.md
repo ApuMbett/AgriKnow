@@ -554,7 +554,7 @@ Per valutare la qualità dei modelli di classificazione multiclasse, sono state 
 ## 7.3 Risultati di Validazione Incrociata (10-Fold CV)
 I risultati sperimentali, aggregati su 30 run indipendenti (3 ripetizioni $\times$ 10 fold), confermano l'efficacia della scelta del Random Forest.
 
-![Feature Importance](img/feature_importance.png)
+![Feature Importance](./docs/img/feature_importance.png)
 
 **Analisi dell'Importanza delle Feature:**
 Come evidenziato dal grafico, le variabili climatiche **Umidità** e **Rainfall** dominano la classificazione (Gini Importance > 0.20), confermando la natura idro-esigente della maggior parte delle colture nel dataset. I nutrienti chimici (K, P, N) seguono con pesi bilanciati, validando la qualità informativa delle rilevazioni del suolo per discriminare tra specie simili.
@@ -578,7 +578,7 @@ L'esperimento, condotto tramite lo script di benchmark `csp_solver.py`, ha messo
 | 50 Parcelle               | 28.84                    | 45932                  | 1.98                            | 50                            | 14.59x         |
 | 100 Parcelle              | 2.09                     | 3367                   | 10.53                           | 100                           | 0.15x          |
 
-![CSP Benchmark](img/csp_benchmark.png)
+![CSP Benchmark](./docs/img/csp_benchmark.png)
 
 **Osservazioni sui Risultati:**
 I dati evidenziano come l'impatto delle euristiche vari significativamente in base alla topologia del problema.
